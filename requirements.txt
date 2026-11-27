@@ -1,0 +1,12 @@
+# Install into the project's .venv:   .venv\Scripts\python.exe -m pip install -r requirements.txt
+PySide6==6.12.0                       # the UI
+psutil==7.2.2                         # CPU / RAM / network / battery
+pycaw==20260927                       # volume + the audio level that drives the visualizer
+comtypes==1.5.0
+screen-brightness-control==0.27.2     # laptop screen brightness
+qrcode==8.2                           # "send to phone" QR codes
+winrt-runtime==4.2.1                  # now playing (Windows media controls)
+winrt-Windows.Media.Control==4!10.0.28000.2957
+winrt-Windows.Foundation==4!10.0.28000.2957
+winrt-Windows.Foundation.Collections==4!10.0.28000.2957
+winrt-Windows.Storage.Streams==4!10.0.28000.2957

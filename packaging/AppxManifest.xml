@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MSIX manifest for N0TCH_PIX3L. build_msix.ps1 fills in {VERSION} and {PUBLISHER}. -->
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+         xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+         IgnorableNamespaces="uap desktop rescap">
+  <Identity Name="cqwertop.N0TCHPIX3L" Publisher="{PUBLISHER}" Version="{VERSION}" ProcessorArchitecture="x64" />
+  <Properties>
+    <DisplayName>N0TCH_PIX3L</DisplayName>
+    <PublisherDisplayName>cqwertop</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+  <Applications>
+    <Application Id="N0TCHPIX3L" Executable="N0TCH_PIX3L\N0TCH_PIX3L.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="N0TCH_PIX3L"
+                          Description="A pixel-art notch and Dynamic Island for the top of your Windows screen."
+                          BackgroundColor="transparent"
+                          Square150x150Logo="Assets\Square150x150Logo.png"
+                          Square44x44Logo="Assets\Square44x44Logo.png" />
+      <Extensions>
+        <!-- "Start with Windows": the user turns this on in Settings > Apps > Startup (see set_autostart in n0tch/app.py) -->
+        <desktop:Extension Category="windows.startupTask" Executable="N0TCH_PIX3L\N0TCH_PIX3L.exe"
+                           EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="N0TCHPIX3L" Enabled="false" DisplayName="N0TCH_PIX3L" />
+        </desktop:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>
